@@ -1,0 +1,19 @@
+# Secretos y contraseñas
+.env
+
+# Archivos autogenerados de Gradle
+.gradle/
+build/
+
+# Configuraciones de IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Archivos compilados de Java y logs
+*.class
+*.log
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
